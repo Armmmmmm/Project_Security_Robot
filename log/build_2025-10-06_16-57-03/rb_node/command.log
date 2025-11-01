@@ -1,0 +1,6 @@
+Invoking command in '/home/arm/ros2_ws/build/rb_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/arm/ros2_ws/src/rb_node -DCMAKE_INSTALL_PREFIX=/home/arm/ros2_ws/install/rb_node
+Invoked command in '/home/arm/ros2_ws/build/rb_node' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/arm/ros2_ws/src/rb_node -DCMAKE_INSTALL_PREFIX=/home/arm/ros2_ws/install/rb_node
+Invoking command in '/home/arm/ros2_ws/build/rb_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arm/ros2_ws/build/rb_node -- -j12 -l12
+Invoked command in '/home/arm/ros2_ws/build/rb_node' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arm/ros2_ws/build/rb_node -- -j12 -l12
+Invoking command in '/home/arm/ros2_ws/build/rb_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/arm/ros2_ws/build/rb_node
+Invoked command in '/home/arm/ros2_ws/build/rb_node' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/arm/ros2_ws/build/rb_node

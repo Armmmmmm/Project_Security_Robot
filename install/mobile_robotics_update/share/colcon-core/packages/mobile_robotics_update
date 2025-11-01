@@ -1,0 +1,1 @@
+controller_manager:gazebo_ros:geometry_msgs:joint_state_publisher:joy_linux:nav2_bringup:nav2_bt_navigator:nav2_controller:nav2_planner:nav2_recoveries:nav2_waypoint_follower:nav_msgs:rclcpp:robot_state_publisher:ros_ga_bridge:sensor_msgs:teleop_twist_joy:tf2:tf2_ros:xacro

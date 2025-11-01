@@ -1,0 +1,97 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"hasInstallRule" : true,
+					"jsonFile" : "directory-.-736e20aeb0075fc76fb7.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.12"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"name" : "",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "mobile_robotics_update",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "imu_tf_broadcaster_node::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-imu_tf_broadcaster_node-764b28c1107098013d24.json",
+					"name" : "imu_tf_broadcaster_node",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "joint_nodeRB::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-joint_nodeRB-684acacd89bf275518d4.json",
+					"name" : "joint_nodeRB",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "mobile_robotics_update_uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-mobile_robotics_update_uninstall-c26f81b77f159679675c.json",
+					"name" : "mobile_robotics_update_uninstall",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "odometryRB::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-odometryRB-ae31c30f80229dc5318c.json",
+					"name" : "odometryRB",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "uninstall::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-uninstall-464c1c7c4a719c444479.json",
+					"name" : "uninstall",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "/home/arm/ros2_ws/build/mobile_robotics_update",
+		"source" : "/home/arm/ros2_ws/src/mobile_robotics_update"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 3
+	}
+}

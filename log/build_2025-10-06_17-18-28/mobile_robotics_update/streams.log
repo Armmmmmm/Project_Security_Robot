@@ -1,0 +1,89 @@
+[0.128s] Invoking command in '/home/arm/ros2_ws/build/mobile_robotics_update': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arm/ros2_ws/build/mobile_robotics_update -- -j12 -l12
+[0.991s] [ 33%] Built target odometryRB
+[0.991s] [ 66%] Built target imu_tf_broadcaster_node
+[0.991s] [100%] Built target joint_nodeRB
+[1.012s] Invoked command in '/home/arm/ros2_ws/build/mobile_robotics_update' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arm/ros2_ws/build/mobile_robotics_update -- -j12 -l12
+[1.042s] Invoking command in '/home/arm/ros2_ws/build/mobile_robotics_update': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/arm/ros2_ws/build/mobile_robotics_update
+[1.070s] -- Install configuration: ""
+[1.071s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/lib/mobile_robotics_update/joint_nodeRB
+[1.071s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/lib/mobile_robotics_update/odometryRB
+[1.071s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/lib/mobile_robotics_update/imu_tf_broadcaster_node
+[1.071s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/launch
+[1.071s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/launch/nav2_git_update.launch.py
+[1.071s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/launch/bringup_robotics.launch.py
+[1.071s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/launch/Cartographer_launch_map.launch.py
+[1.071s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/launch/occupancy_grid.launch.py
+[1.073s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/launch/nav2_update.launch.py
+[1.077s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/launch/robot.launch.py
+[1.078s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/launch/map_launch.launch.py
+[1.078s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/launch/imu_filter.launch.py
+[1.083s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/launch/gazebo_sim.launch.py
+[1.083s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/launch/joystick.launch.py
+[1.083s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/launch/localization.launch.py
+[1.083s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/launch/view_robot.launch.py
+[1.084s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/urdf
+[1.084s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/urdf/robot_core.urdf.xacro
+[1.084s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/urdf/backup_ros2_control.xacro
+[1.084s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/urdf/SLAM.text
+[1.084s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/urdf/camera.xacro
+[1.084s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/urdf/backup_gazebo_plugin.xacro
+[1.084s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/urdf/Security_Robot_Mark_20.xacro
+[1.084s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/urdf/gazebo_plugin.xacro
+[1.084s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/urdf/lidar.xacro
+[1.084s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/urdf/Assembly_Robotics_.xacro
+[1.084s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/urdf/inertial_macros.xacro
+[1.084s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/urdf/ros2_control.xacro
+[1.084s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/urdf/command.text
+[1.084s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/urdf/Security Robot.xacro
+[1.085s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/urdf/Assembly_Robotics.xacro
+[1.085s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/urdf/Security_Robot_Mark_19.xacro
+[1.085s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/meshes
+[1.085s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/meshes/Left_Wheel.STL
+[1.085s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/meshes/Lidar_Link.STL
+[1.085s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/meshes/Right_Wheel.STL
+[1.085s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/meshes/base_footprint.STL
+[1.085s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/meshes/base_link.STL
+[1.085s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/config
+[1.085s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/config/controllers.yaml
+[1.085s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/config/navigationRviz_.rviz
+[1.085s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/config/mapper_params_online_async.yaml
+[1.085s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/config/my_map_save.yaml
+[1.085s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/config/ekf.yaml
+[1.086s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/config/slam.rviz
+[1.086s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/config/twist_mux.yaml
+[1.086s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/config/fastrtps_profiles.xml
+[1.086s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/config/nav2_lino.yaml
+[1.086s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/config/nav2_params.yaml
+[1.086s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/config/nav2_git_paramskub.yaml
+[1.086s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/config/config.rviz
+[1.086s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/config/joystick.yaml
+[1.086s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/config/Cartographer.lua
+[1.096s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/config/map
+[1.096s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/config/map/my_map_serial.posegraph
+[1.108s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/config/map/my_map_serial.data
+[1.109s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/config/map/my_map_save.yaml
+[1.109s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/config/map/my_map_save.pgm
+[1.109s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/config/map_rviz.rviz
+[1.109s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/config/amcl.yaml
+[1.109s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/config/navrviz2_.rviz
+[1.109s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/map
+[1.109s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/map/my_map_serial.posegraph
+[1.109s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/map/my_map_serial.data
+[1.109s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/map/my_map_save.yaml
+[1.109s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/map/my_map_save.pgm
+[1.109s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/ament_index/resource_index/package_run_dependencies/mobile_robotics_update
+[1.109s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/ament_index/resource_index/parent_prefix_path/mobile_robotics_update
+[1.110s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/environment/ament_prefix_path.sh
+[1.110s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/environment/ament_prefix_path.dsv
+[1.110s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/environment/path.sh
+[1.110s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/environment/path.dsv
+[1.110s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/local_setup.bash
+[1.110s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/local_setup.sh
+[1.110s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/local_setup.zsh
+[1.110s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/local_setup.dsv
+[1.110s] -- Installing: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/package.dsv
+[1.110s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/ament_index/resource_index/packages/mobile_robotics_update
+[1.110s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/cmake/mobile_robotics_updateConfig.cmake
+[1.110s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/cmake/mobile_robotics_updateConfig-version.cmake
+[1.110s] -- Up-to-date: /home/arm/ros2_ws/install/mobile_robotics_update/share/mobile_robotics_update/package.xml
+[1.131s] Invoked command in '/home/arm/ros2_ws/build/mobile_robotics_update' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/arm/ros2_ws/build/mobile_robotics_update

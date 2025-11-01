@@ -1,0 +1,24 @@
+[0.183s] Invoking command in '/home/arm/ros2_ws/build/rb_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arm/ros2_ws/build/rb_node -- -j12 -l12
+[0.227s] [ 50%] Built target odometryRB
+[0.231s] [100%] Built target joint_nodeRB
+[0.252s] Invoked command in '/home/arm/ros2_ws/build/rb_node' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arm/ros2_ws/build/rb_node -- -j12 -l12
+[0.255s] Invoking command in '/home/arm/ros2_ws/build/rb_node': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/arm/ros2_ws/build/rb_node
+[0.262s] -- Install configuration: ""
+[0.262s] -- Up-to-date: /home/arm/ros2_ws/install/rb_node/lib/rb_node/joint_nodeRB
+[0.262s] -- Up-to-date: /home/arm/ros2_ws/install/rb_node/lib/rb_node/odometryRB
+[0.262s] -- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/ament_index/resource_index/package_run_dependencies/rb_node
+[0.262s] -- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/ament_index/resource_index/parent_prefix_path/rb_node
+[0.262s] -- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/rb_node/environment/ament_prefix_path.sh
+[0.262s] -- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/rb_node/environment/ament_prefix_path.dsv
+[0.262s] -- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/rb_node/environment/path.sh
+[0.262s] -- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/rb_node/environment/path.dsv
+[0.262s] -- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/rb_node/local_setup.bash
+[0.262s] -- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/rb_node/local_setup.sh
+[0.262s] -- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/rb_node/local_setup.zsh
+[0.263s] -- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/rb_node/local_setup.dsv
+[0.263s] -- Installing: /home/arm/ros2_ws/install/rb_node/share/rb_node/package.dsv
+[0.263s] -- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/ament_index/resource_index/packages/rb_node
+[0.263s] -- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/rb_node/cmake/rb_nodeConfig.cmake
+[0.263s] -- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/rb_node/cmake/rb_nodeConfig-version.cmake
+[0.263s] -- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/rb_node/package.xml
+[0.265s] Invoked command in '/home/arm/ros2_ws/build/rb_node' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/arm/ros2_ws/build/rb_node

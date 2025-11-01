@@ -1,0 +1,76 @@
+[1.084s] Invoking command in '/home/arm/ros2_ws/build/ros2_mpu6050': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/arm/ros2_ws/src/ros2_mpu6050 -DCMAKE_INSTALL_PREFIX=/home/arm/ros2_ws/install/ros2_mpu6050
+[1.309s] -- The C compiler identification is GNU 11.4.0
+[1.540s] -- The CXX compiler identification is GNU 11.4.0
+[1.565s] -- Detecting C compiler ABI info
+[1.866s] -- Detecting C compiler ABI info - done
+[1.916s] -- Check for working C compiler: /usr/bin/cc - skipped
+[1.916s] -- Detecting C compile features
+[1.918s] -- Detecting C compile features - done
+[1.942s] -- Detecting CXX compiler ABI info
+[2.366s] -- Detecting CXX compiler ABI info - done
+[2.438s] -- Check for working CXX compiler: /usr/bin/c++ - skipped
+[2.438s] -- Detecting CXX compile features
+[2.441s] -- Detecting CXX compile features - done
+[2.454s] -- Found ament_cmake: 1.3.12 (/opt/ros/humble/share/ament_cmake/cmake)
+[3.916s] -- Found Python3: /home/arm/.espressif/python_env/idf5.5_py3.10_env/bin/python3 (found version "3.10.12") found components: Interpreter 
+[4.314s] -- Found rclcpp: 16.0.15 (/opt/ros/humble/share/rclcpp/cmake)
+[4.490s] -- Found rosidl_generator_c: 3.1.7 (/opt/ros/humble/share/rosidl_generator_c/cmake)
+[4.508s] -- Found rosidl_adapter: 3.1.7 (/opt/ros/humble/share/rosidl_adapter/cmake)
+[4.543s] -- Found rosidl_generator_cpp: 3.1.7 (/opt/ros/humble/share/rosidl_generator_cpp/cmake)
+[4.613s] -- Using all available rosidl_typesupport_c: rosidl_typesupport_fastrtps_c;rosidl_typesupport_introspection_c
+[4.702s] -- Using all available rosidl_typesupport_cpp: rosidl_typesupport_fastrtps_cpp;rosidl_typesupport_introspection_cpp
+[4.960s] -- Found rmw_implementation_cmake: 6.1.2 (/opt/ros/humble/share/rmw_implementation_cmake/cmake)
+[4.969s] -- Found rmw_cyclonedds_cpp: 1.3.4 (/opt/ros/humble/share/rmw_cyclonedds_cpp/cmake)
+[5.053s] -- Using RMW implementation 'rmw_cyclonedds_cpp' as default
+[5.091s] -- Looking for pthread.h
+[5.317s] -- Looking for pthread.h - found
+[5.317s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD
+[5.597s] -- Performing Test CMAKE_HAVE_LIBC_PTHREAD - Success
+[5.597s] -- Found Threads: TRUE  
+[5.825s] -- Found sensor_msgs: 4.9.0 (/opt/ros/humble/share/sensor_msgs/cmake)
+[6.318s] -- Configuring done
+[6.390s] -- Generating done
+[6.420s] -- Build files have been written to: /home/arm/ros2_ws/build/ros2_mpu6050
+[6.453s] Invoked command in '/home/arm/ros2_ws/build/ros2_mpu6050' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/arm/ros2_ws/src/ros2_mpu6050 -DCMAKE_INSTALL_PREFIX=/home/arm/ros2_ws/install/ros2_mpu6050
+[6.453s] Invoking command in '/home/arm/ros2_ws/build/ros2_mpu6050': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arm/ros2_ws/build/ros2_mpu6050 -- -j12 -l12
+[6.666s] [ 12%] [32mBuilding CXX object CMakeFiles/ros2_mpu6050.dir/src/mpu6050.cpp.o[0m
+[7.940s] [ 25%] [32mBuilding CXX object CMakeFiles/ros2_mpu6050.dir/src/mpu6050_node.cpp.o[0m
+[19.031s] [ 37%] [32mBuilding CXX object CMakeFiles/ros2_mpu6050.dir/src/mpu6050_hal.cpp.o[0m
+[19.952s] [ 50%] [32m[1mLinking CXX executable ros2_mpu6050[0m
+[20.644s] [ 50%] Built target ros2_mpu6050
+[20.738s] [ 62%] [32mBuilding CXX object CMakeFiles/ros2_mpu6050_calibrate.dir/src/mpu6050.cpp.o[0m
+[22.094s] [ 75%] [32mBuilding CXX object CMakeFiles/ros2_mpu6050_calibrate.dir/src/mpu6050_calibrate.cpp.o[0m
+[22.995s] [ 87%] [32mBuilding CXX object CMakeFiles/ros2_mpu6050_calibrate.dir/src/mpu6050_hal.cpp.o[0m
+[23.633s] [100%] [32m[1mLinking CXX executable ros2_mpu6050_calibrate[0m
+[23.969s] [100%] Built target ros2_mpu6050_calibrate
+[24.007s] Invoked command in '/home/arm/ros2_ws/build/ros2_mpu6050' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arm/ros2_ws/build/ros2_mpu6050 -- -j12 -l12
+[24.007s] Invoking command in '/home/arm/ros2_ws/build/ros2_mpu6050': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/arm/ros2_ws/build/ros2_mpu6050
+[24.030s] -- Install configuration: ""
+[24.030s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/include/include
+[24.033s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/include/include/ros2_mpu6050
+[24.034s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/include/include/ros2_mpu6050/mpu6050_node.h
+[24.034s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/include/include/ros2_mpu6050/mpu6050_hal.h
+[24.034s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/include/include/ros2_mpu6050/mpu6050.h
+[24.034s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/lib/ros2_mpu6050/ros2_mpu6050
+[24.041s] -- Set runtime path of "/home/arm/ros2_ws/install/ros2_mpu6050/lib/ros2_mpu6050/ros2_mpu6050" to ""
+[24.041s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/lib/ros2_mpu6050/ros2_mpu6050_calibrate
+[24.041s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/share/ros2_mpu6050/config
+[24.041s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/share/ros2_mpu6050/config/params.yaml
+[24.042s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/share/ros2_mpu6050/launch
+[24.042s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/share/ros2_mpu6050/launch/ros2_mpu6050.launch.py
+[24.042s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/share/ament_index/resource_index/package_run_dependencies/ros2_mpu6050
+[24.042s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/share/ament_index/resource_index/parent_prefix_path/ros2_mpu6050
+[24.042s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/share/ros2_mpu6050/environment/ament_prefix_path.sh
+[24.042s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/share/ros2_mpu6050/environment/ament_prefix_path.dsv
+[24.042s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/share/ros2_mpu6050/environment/path.sh
+[24.042s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/share/ros2_mpu6050/environment/path.dsv
+[24.042s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/share/ros2_mpu6050/local_setup.bash
+[24.042s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/share/ros2_mpu6050/local_setup.sh
+[24.043s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/share/ros2_mpu6050/local_setup.zsh
+[24.043s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/share/ros2_mpu6050/local_setup.dsv
+[24.043s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/share/ros2_mpu6050/package.dsv
+[24.043s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/share/ament_index/resource_index/packages/ros2_mpu6050
+[24.053s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/share/ros2_mpu6050/cmake/ros2_mpu6050Config.cmake
+[24.053s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/share/ros2_mpu6050/cmake/ros2_mpu6050Config-version.cmake
+[24.053s] -- Installing: /home/arm/ros2_ws/install/ros2_mpu6050/share/ros2_mpu6050/package.xml
+[24.054s] Invoked command in '/home/arm/ros2_ws/build/ros2_mpu6050' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/arm/ros2_ws/build/ros2_mpu6050

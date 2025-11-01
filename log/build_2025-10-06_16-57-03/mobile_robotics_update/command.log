@@ -1,0 +1,6 @@
+Invoking command in '/home/arm/ros2_ws/build/mobile_robotics_update': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/arm/ros2_ws/src/mobile_robotics_update -DCMAKE_INSTALL_PREFIX=/home/arm/ros2_ws/install/mobile_robotics_update
+Invoked command in '/home/arm/ros2_ws/build/mobile_robotics_update' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake /home/arm/ros2_ws/src/mobile_robotics_update -DCMAKE_INSTALL_PREFIX=/home/arm/ros2_ws/install/mobile_robotics_update
+Invoking command in '/home/arm/ros2_ws/build/mobile_robotics_update': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arm/ros2_ws/build/mobile_robotics_update -- -j12 -l12
+Invoked command in '/home/arm/ros2_ws/build/mobile_robotics_update' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --build /home/arm/ros2_ws/build/mobile_robotics_update -- -j12 -l12
+Invoking command in '/home/arm/ros2_ws/build/mobile_robotics_update': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/arm/ros2_ws/build/mobile_robotics_update
+Invoked command in '/home/arm/ros2_ws/build/mobile_robotics_update' returned '0': CMAKE_PREFIX_PATH=${CMAKE_PREFIX_PATH}:/opt/ros/humble /usr/bin/cmake --install /home/arm/ros2_ws/build/mobile_robotics_update

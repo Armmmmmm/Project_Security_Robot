@@ -1,0 +1,22 @@
+[35m[1mConsolidate compiler generated dependencies of target joint_nodeRB[0m
+[ 50%] Built target joint_nodeRB
+[35m[1mConsolidate compiler generated dependencies of target odometryRB[0m
+[100%] Built target odometryRB
+-- Install configuration: ""
+-- Up-to-date: /home/arm/ros2_ws/install/rb_node/lib/rb_node/joint_nodeRB
+-- Up-to-date: /home/arm/ros2_ws/install/rb_node/lib/rb_node/odometryRB
+-- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/ament_index/resource_index/package_run_dependencies/rb_node
+-- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/ament_index/resource_index/parent_prefix_path/rb_node
+-- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/rb_node/environment/ament_prefix_path.sh
+-- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/rb_node/environment/ament_prefix_path.dsv
+-- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/rb_node/environment/path.sh
+-- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/rb_node/environment/path.dsv
+-- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/rb_node/local_setup.bash
+-- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/rb_node/local_setup.sh
+-- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/rb_node/local_setup.zsh
+-- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/rb_node/local_setup.dsv
+-- Installing: /home/arm/ros2_ws/install/rb_node/share/rb_node/package.dsv
+-- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/ament_index/resource_index/packages/rb_node
+-- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/rb_node/cmake/rb_nodeConfig.cmake
+-- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/rb_node/cmake/rb_nodeConfig-version.cmake
+-- Up-to-date: /home/arm/ros2_ws/install/rb_node/share/rb_node/package.xml
